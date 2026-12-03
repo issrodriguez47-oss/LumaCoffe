@@ -1,3 +1,9 @@
+/*
+ * LuMa Coffee - Proyecto final ISW211 Programación de Dispositivos Móviles (UPAEP)
+ * Integrantes:
+ *   Magali Ismerai Rodriguez Rodriguez - 3481988
+ *   Luis Domingo Solano Barrientos - 26270321
+ */
 package com.luigi.lumacoffe;
 import android.content.Intent;
 import android.os.Bundle;

@@ -10,8 +10,8 @@ Proyecto final de **ISW211 – Programación de Dispositivos Móviles**, UPAEP, 
 
 ## Integrantes del equipo
 
-- Magali Ismerai Rodriguez Rodriguez
-- Luis Domingo Solano Barrientos
+- Magali Ismerai Rodriguez Rodriguez - 3481988
+- Luis Domingo Solano Barrientos - 26270321
 
 ## Descripción general
 
@@ -138,5 +138,5 @@ LumaCoffe/
 ## Documentación
 
 - Documento de requerimientos: [docs/Documento_de_Requerimientos_LumaCoffe.pdf](docs/Documento_de_Requerimientos_LumaCoffe.pdf)
-- Prototipos de interfaz: _(agregar archivo o enlace)_
-- Modelo de base de datos: _(agregar archivo)_
+- Prototipos de interfaz: [docs/prototipos.pdf](docs/prototipos.pdf)
+- Modelo de base de datos: [docs/base_de_datos](docs/base_de_datos/Explicacion_base_de_datos.md) (script SQL, diagrama y explicación)
