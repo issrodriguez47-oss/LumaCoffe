@@ -137,8 +137,4 @@ LumaCoffe/
 | --- | --- | --- |
 | ![Personalización](capturas/personalizar.png) | ![Carrito](capturas/carrito.png) | ![Código QR](capturas/qr.png) |
 
-## Documentación
 
-- Documento de requerimientos: _(agregar nombre del archivo, por ejemplo `docs/Documento_de_Requerimientos.pdf`)_
-- Prototipos de interfaz: _(agregar archivo o enlace)_
-- Modelo de base de datos: _(agregar archivo)_
