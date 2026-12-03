@@ -10,9 +10,10 @@ Proyecto final de **ISW211 – Programación de Dispositivos Móviles**, UPAEP, 
 
 ## Integrantes del equipo
 
-- _Nombre completo 1_
-- _Nombre completo 2_
-- _Nombre completo 3_
+Magali Ismerai Rodriguez Rodriguez -3481988
+
+Luis Domingo Solano Barrientos - 26270321
+
 
 ## Descripción general
 
